@@ -1,7 +1,3 @@
-# glib
-Custom view and utilities for Android apps
-
-
 Glib provide custom view for TextView, Button, EditText, Expand GridView, Expand ListView, ScrollListView, Touch ImageView, and Loading Dialog
 
 Utilities on this lib is:
